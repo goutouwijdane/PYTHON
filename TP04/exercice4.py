@@ -6,4 +6,5 @@ print("min est ",min(C))
 for i in range(len(C)):
     if C[i]>37.5:
         print(C[i])
-C.sort()
+l=sorted(C)
+print(l)
