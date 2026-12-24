@@ -34,7 +34,6 @@ def updat_equipement_quantity(equipement_id,change):
             print("le nombre d'equipement est modifie")
             
 def load_equipements():
-    try:
         with open("equipements.txt", "r", encoding="utf-8") as f:
             lines = f.readlines()
 
@@ -56,5 +55,4 @@ def load_equipements():
 
                     equipements.append(equipement)
 
-    except FileNotFoundError:
         print("Le fichier n'existe pas encore.")
